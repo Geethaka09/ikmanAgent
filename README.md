@@ -1,4 +1,4 @@
-# 💰 Ikman Valuator (AI Agent)
+#  Ikman Valuator (AI Agent)
 
 > **"Sellers want the highest price. Buyers want the lowest. This Agent finds the *Fair* price."**
 
@@ -6,35 +6,35 @@
 
 ---
 
-## 🧩 Architecture
+##  Architecture
 
 This project employs a **Multi-Agent Workflow** to process raw market data:
 
-### 1. 🕵️ Agent A (The Scraper)
+### 1.  Agent A (The Scraper)
 * **Live Connection:** Connects to `ikman.lk` to fetch real-time listings.
 * **Deep Parsing:** Extracts hidden details such as **Model Year**, **Condition**, and **Posted Date** from the HTML.
 * **Timekeeper Logic:** Applies a configurable filter (7 to 90 days) to ignore obsolete or stale advertisements.
 
-### 2. 🧠 Agent B (The Analyst)
+### 2.  Agent B (The Analyst)
 * **Smart Filtering:** Uses blacklist logic and price-ratios to detect and discard "Spare Parts" and "Rentals" that are miscategorized as full vehicles.
 * **Outlier Detection:** Removes statistical anomalies (suspiciously cheap or overpriced listings) to calculate a clean, accurate market average.
 
-### 3. 📊 The Dashboard
+### 3.  The Dashboard
 * **Reactive UI:** A Streamlit interface that visualizes price distributions.
 * **Actionable Insights:** Provides clear "Buy/Sell" zones based on calculated market averages.
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
-* ✅ **Real-Time Data Pipeline:** Fetches fresh data on-demand; eliminates reliance on stale databases.
-* ✅ **Intelligent Noise Reduction:** Automatically distinguishes between a vehicle (e.g., "Toyota Vitz" @ Rs 6M) and a part (e.g., "Toyota Vitz Bumper" @ Rs 15k).
-* ✅ **Model Year Extraction:** Utilizes Regex to identify manufacturing years from listing titles for accurate valuation.
-* ✅ **Interactive Market Window:** Users can adjust the date range (e.g., last 14 days vs. last 2 months) via a slider.
+*  **Real-Time Data Pipeline:** Fetches fresh data on-demand; eliminates reliance on stale databases.
+*  **Intelligent Noise Reduction:** Automatically distinguishes between a vehicle (e.g., "Toyota Vitz" @ Rs 6M) and a part (e.g., "Toyota Vitz Bumper" @ Rs 15k).
+*  **Model Year Extraction:** Utilizes Regex to identify manufacturing years from listing titles for accurate valuation.
+*  **Interactive Market Window:** Users can adjust the date range (e.g., last 14 days vs. last 2 months) via a slider.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 | :--- | :--- |
@@ -46,11 +46,11 @@ This project employs a **Multi-Agent Workflow** to process raw market data:
 
 ---
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/YOUR_USERNAME/ikmanAgent.git
+    git clone https://github.com/Geethaka09/ikmanAgent.git
     cd ikmanAgent
     ```
 
@@ -70,7 +70,7 @@ This project employs a **Multi-Agent Workflow** to process raw market data:
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 ikmanAgent/
@@ -84,7 +84,7 @@ ikmanAgent/
 
 ---
 
-## ⚖️ Legal Disclaimer
+##  Legal Disclaimer
 
 **This software is developed for educational and research purposes only.**
 
