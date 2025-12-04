@@ -1,0 +1,20 @@
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+env/
+venv/
+.venv/
+
+# Data (Optional: If you don't want to share your scraped CSVs)
+*.csv
+
+# Mac/Windows junk
+.DS_Store
+Thumbs.db
+
+# Secrets (Never upload API keys!)
+.env
+keys.py
